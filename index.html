@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sopachuy Turístico - Descubre su Magia</title>
+    <style>
+        /* --- ESTILOS GENERALES (CSS) --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f7f5f0; /* Fondo cálido natural */
+            color: #2c3e50;
+        }
+
+        /* Banner de Encabezado */
+        header {
+            background: linear-gradient(135deg, #1b4d3e, #2e7d32); /* Tonos verdes de naturaleza */
+            color: white;
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        /* Contenedor Principal */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        /* Sección Introductoria */
+        .intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 3rem auto;
+            line-height: 1.6;
+        }
+
+        /* Grid de Destinos Turísticos (2 columnas en pantallas grandes) */
+        .grid-destinos {
+            display: table;
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 20px;
+        }
+
+        .grid-row {
+            display: table-row;
+        }
+
+        .destino-card {
+            display: table-cell;
+            width: 50%;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            vertical-align: top;
+        }
+
+        /* Contenedor e Imagen */
+        .img-container {
+            width: 100%;
+            height: 300px;
+            background-color: #e0dbd1; /* Fondo por si no se carga la imagen */
+            overflow: hidden;
+            position: relative;
+        }
+
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Información de las Tarjetas */
+        .info-card {
+            padding: 1.8rem;
+        }
+
+        .info-card h3 {
+            color: #1b4d3e;
+            font-size: 1.4rem;
+            margin-bottom: 0.8rem;
+            border-left: 4px solid #d4a373; /* Acento color tierra */
+            padding-left: 10px;
+        }
+
+        .info-card p {
+            font-size: 0.95rem;
+            line-height: 1.5;
+            color: #555;
+            margin-bottom: 1.2rem;
+        }
+
+        /* Botón de Interacción */
+        .btn-explorar {
+            background-color: #1b4d3e;
+            color: white;
+            border: none;
+            padding: 0.7rem 1.2rem;
+            font-size: 0.9rem;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            width: 100%;
+            transition: background 0.3s ease;
+        }
+
+        .btn-explorar:hover {
+            background-color: #d4a373;
+        }
+
+        /* Pie de Página */
+        footer {
+            background-color: #1a1a1a;
+            color: #f7f5f0;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 4rem;
+            font-size: 0.9rem;
+        }
+
+        /* Ajustes Responsivos Básicos */
+        @media (max-width: 768px) {
+            .grid-destinos, .grid-row, .destino-card {
+                display: block;
+                width: 100%;
+            }
+            .destino-card {
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sopachuy: Paraíso Escondido</h1>
+        <p>Descubre la aventura, el agua cristalina y la naturaleza en Chuquisaca</p>
+    </header>
+
+    <div class="container">
+        
+        <section class="intro">
+            <h2>Destinos Imperdibles</h2>
+            <p>Sopachuy te espera con paisajes mágicos, balnearios naturales únicos y caídas de agua impresionantes. Explora los cuatro puntos más emblemáticos de nuestra región.</p>
+        </section>
+
+        <div class="grid-destinos">
+            
+            <div class="grid-row">
+                
+                <div class="destino-card">
+                    <div class="img-container">
+                        <img src="3.jpg" alt="La Poza de la Tortuga - Sopachuy">
+                    </div>
+                    <div class="info-card">
+                        <h3>1. La Poza de la Tortuga</h3>
+                        <p>Una increíble y pasiva formación natural de agua ideal para relajarse. Su nombre se debe a las singulares formaciones rocosas circundantes y la serenidad del entorno silvestre.</p>
+                        <button class="btn-explorar" onclick="verDetalles('La Poza de la Tortuga', 'Se recomienda llevar ropa cómoda de baño y protector solar. El acceso es libre durante el día.')">¿Cómo llegar?</button>
+                    </div>
+                </div>
+
+                <div class="destino-card">
+                    <div class="img-container">
+                        <img src="1.jpg" alt="Cascada Milagrosa - Sopachuy">
+                    </div>
+                    <div class="info-card">
+                        <h3>2. Cascada Principal (Salto Mayor)</h3>
+                        <p>La primera de las tres cascadas más importantes de Sopachuy. Cuenta con una caída imponente de agua cristalina pura que alimenta las fosas inferiores, perfecta para los amantes de las fotografías de paisaje.</p>
+                        <button class="btn-explorar" onclick="verDetalles('Cascada Principal', 'Esta cascada ofrece la caída más alta. Cuenta con senderos señalizados para caminata de nivel medio.')">¿Cómo llegar?</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="grid-row">
+                
+                <div class="destino-card">
+                    <div class="img-container">
+                        <img src="2.webp" alt="Cascadas Escondidas - Sopachuy">
+                    </div>
+                    <div class="info-card">
+                        <h3>3. El Circuito de las Cascadas</h3>
+                        <p>Complementando el recorrido de las tres cascadas importantes, este sector te permite adentrarte entre cañones naturales y cortinas de agua refrescantes en un circuito de ecoturismo inigualable.</p>
+                        <button class="btn-explorar" onclick="verDetalles('Circuito de las Cascadas', 'Ideal para realizar senderismo guiado. Asegúrate de llevar calzado con buen agarre para las rocas húmedas.')">¿Cómo llegar?</button>
+                    </div>
+                </div>
+
+                <div class="destino-card">
+                    <div class="img-container">
+                        <img src="4.webp" alt="La Poza del Vado - Sopachuy">
+                    </div>
+                    <div class="info-card">
+                        <h3>4. La Poza del Vado</h3>
+                        <p>El lugar preferido por los visitantes locales y turistas para refrescarse por las tardes. Sus aguas calmadas forman una piscina natural espaciosa y de fácil acceso para toda la familia.</p>
+                        <button class="btn-explorar" onclick="verDetalles('La Poza del Vado', 'Ubicada muy cerca del área de camping principal. Es el sitio ideal para nadar de forma segura.')">¿Cómo llegar?</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Municipio de Sopachuy - Departamento de Turismo y Cultura</p>
+        <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 5px;">Diseño Web Profesional para Ecoturismo</p>
+    </footer>
+
+    <script>
+        function verDetalles(nombreLugar, recomendaciones) {
+            alert("📍 DESTINO: " + nombreLugar + "\n\n📋 Información Turística:\n" + recomendaciones + "\n\n¡Disfruta tu viaje con responsabilidad cuidando la naturaleza!");
+        }
+    </script>
+
+</body>
+</html>
